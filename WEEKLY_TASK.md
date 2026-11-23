@@ -13,7 +13,7 @@ Use only free tools: the built-in web fetch tool, never Firecrawl or other paid 
 2. If `ranAt` is more than 8 days old, the Monday run did not happen. Note it in
    the report (GitHub turns off scheduled workflows in repositories with no
    activity for 60 days; a commit or a manual run turns them back on).
-3. If `result` is `ok`, go to step 2.
+3. If `result` is `ok`, compare sites with last week (step 1.6), then go to step 2.
 4. If `result` is `failed`, read `logTail`:
    - Timeout, connection error, or a 5xx error from a city site: the source was
      down. Note it and move on. Next week's run retries.
@@ -27,6 +27,19 @@ Use only free tools: the built-in web fetch tool, never Firecrawl or other paid 
    `data/refresh_status.json` to change (pull every 2 minutes, up to 20 minutes).
    If it still fails, try one more fix. If that fails too, stop and say so in the
    report. Do not loop.
+6. Compare this week's site list with last week's. This is the main purpose of
+   the weekly check. Take `data/sites.json` from the newest "Site data refresh"
+   commit and from the previous week's refresh commit (`git log -- data/sites.json`)
+   and compare them by site `id`.
+   - Added: list each new site's name, address and city.
+   - Removed: list each site that is gone, with name, address and city. A site
+     comes off when its city source no longer lists it as active. The refresh
+     removes it from the page on its own; confirm it is no longer in
+     `data/sites.json`, `data/map.json` or `index.html`. If a removed site is still
+     kept on the page by a manual record in `scripts/build_data.py` (for example
+     `EXTRA_A80_IDS`), take it out unless a source shows it is still active, and
+     say so in the commit.
+   - If the refresh failed this week, there is nothing new to compare; say so.
 
 ## 2. Add new Boston Employment Commission records
 
@@ -59,6 +72,8 @@ Follow MAINTENANCE.md step 2. In short:
 End with a short plain summary for Kai:
 - Did Monday's refresh work, and how many sites are on the page now
   (from the `sites` line in `logTail`).
+- Sites added and sites removed since last week, by name and address
+  (from step 1.6). Say "none" if there were no changes.
 - Anything fixed in the script.
 - BEC documents read, and projects or contractors added or changed.
 - Anything that needs a person to look at it.
