@@ -1,7 +1,7 @@
 {
   "result": "ok",
-  "ranAt": "2026-11-16T11:28:25+00:00",
+  "ranAt": "2026-11-23T11:12:02+00:00",
   "trigger": "schedule",
-  "runUrl": "https://github.com/Kai-YBB/327-328-site-tracker/actions/runs/43858027419",
-  "logTail": "wrote /home/runner/work/327-328-site-tracker/327-328-site-tracker/data/sites.json\nsites 161 {'Boston': 109, 'Cambridge': 36, 'Somerville': 16} Counter({'327': 88, '328': 73})\nlabor Counter({None: 151, 'open': 7, 'union': 3})\n"
+  "runUrl": "https://github.com/Kai-YBB/327-328-site-tracker/actions/runs/45162969305",
+  "logTail": "wrote /home/runner/work/327-328-site-tracker/327-328-site-tracker/data/sites.json\nsites 159 {'Boston': 108, 'Cambridge': 36, 'Somerville': 15} Counter({'327': 87, '328': 72})\nlabor Counter({None: 149, 'open': 7, 'union': 3})\n"
 }
