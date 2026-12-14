@@ -104,6 +104,7 @@ BEC = {
     "a2026-09": ("BEC agenda, Sept 16, 2026", "https://search.boston.gov/sites/default/files/file/2026/09/September%2016%2C%202026%5ELJ_BEC%20Agenda_Public%20Notice.docx.pdf", "2026-09-16"),
     "a2026-10": ("BEC agenda, Oct 21, 2026", "https://www.boston.gov/sites/default/files/file/2026/10/October%2021%2C%202026%5ELJ_BEC%20Agenda_Public%20Notice.docx%20%282%29.pdf", "2026-10-21"),
     "a2026-11": ("BEC agenda, Nov 18, 2026", "https://content.boston.gov/sites/default/files/file/2026/11/BEC.11.9.2026.pdf", "2026-11-18"),
+    "a2026-12": ("BEC agenda, Dec 16, 2026", "https://content.boston.gov/sites/default/files/file/2026/12/December%2016%2C%202026%5ELJ_BEC%20Agenda.docx%20%282%29%20%281%29.pdf", "2026-12-16"),
 }
 
 def ev(ref, text):
@@ -249,6 +250,10 @@ attach(4638, labor="open", laborNote="Listed as Open Shop (project name: Modera 
        bec=[ev("a2026-11", "Project review (Hybrids), listed as Open Shop (Modera Allston, Special/Review).")],
        developer="Mill Creek Residential",
        notes=["Mill Creek Residential press release (Feb 2026): Modera Allston, 240 homes at 250 Everett Street, has broken ground. First move-ins expected early 2028."])
+attach(3561, labor="union", laborNote="Listed as Union (project name: NU 840 Columbus Ave.).", laborRef="a2026-12",
+       bec=[ev("a2026-12", "Project review (NU 840 Columbus Ave.), listed as Union.")])
+attach(4557, labor="union", laborNote="Listed as Union (project names: St. Mary's 4% and St. Mary's 9%).", laborRef="a2026-12",
+       bec=[ev("a2026-12", "Special presentations (St. Mary's 4% and St. Mary's 9%), both listed as Union.")])
 attach(2594, notes=["City housing list also shows 127 Amory Street (The Community Builders) and Amory Greene (Urban Edge) in construction on Amory Street."])
 attach(4025, notes=["City housing list also shows NUBA Homes (Urbanica) in construction."], developer="Urbanica")
 attach(4301, notes=["City housing list: Brooke House at Olmsted Village (2Life Communities)."])
@@ -293,7 +298,8 @@ extra.append(manual("bos-neu-maf", "Northeastern University Multipurpose Athleti
 extra.append(manual("bos-pfd-necc", "BCYF North End Community Center", "471 Commercial Street, Boston, MA 02109", "North End", "327",
     42.367522, -71.053199, "Under construction", "pfd", "https://www.boston.gov/departments/public-facilities/project/north-end-community-center",
     "City project page", size="Large", desc="New community center next to Mirabella Pool, replacing the Nazzaro Community Center. Completion expected summer 2028.",
-    developer="City of Boston", bec=[ev("a2026-07", "Special presentation.")]))
+    developer="City of Boston", labor="open", laborNote="Listed as Open Shop (project name: North End Community Center).", laborRef="a2026-12",
+    bec=[ev("a2026-12", "Project review (North End Community Center), listed as Open Shop."), ev("a2026-07", "Special presentation.")]))
 extra.append(manual("bos-pfd-grovehall", "BCYF Grove Hall Community Center", "40 Geneva Avenue, Boston, MA 02121", "Dorchester", "327",
     42.307793, -71.080556, "Under construction", "pfd", "https://www.boston.gov/departments/public-facilities/project/bcyf-grove-hall-community-center",
     "City project page", size="Small", sqft=41866, desc="41,866 sq ft community center with a pool and gym. Completion expected spring 2028.", developer="City of Boston"))
