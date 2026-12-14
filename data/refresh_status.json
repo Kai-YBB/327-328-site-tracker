@@ -1,7 +1,7 @@
 {
   "result": "ok",
-  "ranAt": "2026-12-07T23:48:26+00:00",
-  "trigger": "schedule",
-  "runUrl": "https://github.com/Kai-YBB/327-328-site-tracker/actions/runs/47947826604",
-  "logTail": "note: project 4757 is no longer listed as under construction; skipped its manual record\nnote: project 1488 is no longer listed as under construction; skipped its manual record\nnote: project 4276 is no longer listed as under construction; skipped its manual record\nwrote /home/runner/work/327-328-site-tracker/327-328-site-tracker/data/sites.json\nsites 155 {'Boston': 104, 'Cambridge': 36, 'Somerville': 15} Counter({'327': 84, '328': 71})\nlabor Counter({None: 145, 'open': 7, 'union': 3})\n"
+  "ranAt": "2026-12-14T17:53:47+00:00",
+  "trigger": "push",
+  "runUrl": "https://github.com/Kai-YBB/327-328-site-tracker/actions/runs/49353354633",
+  "logTail": "note: project 4757 is no longer listed as under construction; skipped its manual record\nnote: project 1488 is no longer listed as under construction; skipped its manual record\nnote: project 4276 is no longer listed as under construction; skipped its manual record\nwrote /home/runner/work/327-328-site-tracker/327-328-site-tracker/data/sites.json\nsites 154 {'Boston': 104, 'Cambridge': 36, 'Somerville': 14} Counter({'327': 84, '328': 70})\nlabor Counter({None: 141, 'open': 8, 'union': 5})\n"
 }
