@@ -1,7 +1,7 @@
 {
-  "result": "failed",
-  "ranAt": "2026-12-21T18:00:41+00:00",
+  "result": "ok",
+  "ranAt": "2026-12-21T18:22:45+00:00",
   "trigger": "workflow_dispatch",
-  "runUrl": "https://github.com/Kai-YBB/327-328-site-tracker/actions/runs/50862880473",
-  "logTail": "FETCH FAILED: https://gis.bostonplans.org/hosting/rest/services/Hosted/A80_project_points_display/FeatureServer/0/query?where=project_status+%3D+%27Permitted+%2F+Under+Construction%27&outFields=%2A&returnGeometry=false&f=json\n  <urlopen error timed out>\n"
+  "runUrl": "https://github.com/Kai-YBB/327-328-site-tracker/actions/runs/50868386279",
+  "logTail": "note: project 4757 is no longer listed as under construction; skipped its manual record\nnote: project 1488 is no longer listed as under construction; skipped its manual record\nnote: project 4276 is no longer listed as under construction; skipped its manual record\nwrote /home/runner/work/327-328-site-tracker/327-328-site-tracker/data/sites.json\nsites 156 {'Boston': 104, 'Cambridge': 36, 'Somerville': 16} Counter({'327': 84, '328': 72})\nlabor Counter({None: 143, 'open': 8, 'union': 5})\n"
 }
